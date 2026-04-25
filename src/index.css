@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;800;900&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-brand-coral: #FF7675;
+  --color-brand-mint: #55E6C1;
+  --color-brand-blue: #74B9FF;
+  --color-brand-yellow: #FFEAA7;
+  --color-brand-dark: #2D3436;
+  --color-brand-grey: #636E72;
+  --color-brand-bg: #FFF9F2;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-brand-dark antialiased font-sans transition-colors duration-500;
+  }
+}
+
+.neo-shadow-mint {
+  box-shadow: 8px 8px 0px 0px #218C74;
+}
+
+.neo-shadow-blue {
+  box-shadow: 8px 8px 0px 0px #0984E3;
+}
+
+.neo-shadow-coral {
+  box-shadow: 8px 8px 0px 0px #D63031;
+}
+
+.neo-shadow-yellow {
+  box-shadow: 8px 8px 0px 0px #FDCB6E;
+}
